@@ -303,7 +303,7 @@ separate from the approved homepage selection described above.
 
 The Publications page continues to preserve its five disciplinary sections as
 the primary visible organization. Its default “All publications” state shows
-all 49 records, including the sole no-current-topic publication. Six client-side
+all 50 records, including the sole no-current-topic publication. Six client-side
 filters use the approved short labels and show topic members within their
 existing disciplinary sections and ordering; empty sections are hidden, while
 multi-topic publications may appear under multiple filter selections without

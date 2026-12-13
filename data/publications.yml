@@ -4,7 +4,7 @@ schema_version: 1
 generated_from:
   - "docs/publications/inventory.yml"
   - "docs/publications/reviewed_inventory.yml"
-record_count: 49
+record_count: 50
 publication_sections:
   - id: "law-reviews"
     source_section: "Law Reviews"
@@ -1352,5 +1352,30 @@ publications:
       pmid: "27919323"
     research_topics:
       - "torts-liability"
+    curated_placements: []
+    homepage_selected: false
+  - id: "el-broader-effects-occupational-licensing-nps"
+    source_section: "Peer-Reviewed Economic and Law Journals"
+    public_section: "economics-empirical-legal-studies"
+    type: "peer_reviewed_journal_article"
+    source_order: 50
+    source_section_order: 12
+    title: "The Broader Effects of Occupational Licensing: Evidence from Nurse Practitioners"
+    ordered_authors:
+      - "Benjamin J. McMichael"
+    authors_display: "Benjamin J. McMichael"
+    authorship_display_basis: "externally_checked_ordered_authors"
+    status: "published"
+    venue: "Journal of Public Economics"
+    year: 2027
+    volume: "265"
+    issue: null
+    pages_or_article_number: "105834"
+    canonical_url: "https://doi.org/10.1016/j.jpubeco.2026.105834"
+    identifiers:
+      doi: "10.1016/j.jpubeco.2026.105834"
+      pmid: null
+    research_topics:
+      - "licensing"
     curated_placements: []
     homepage_selected: false

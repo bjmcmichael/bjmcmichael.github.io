@@ -2,6 +2,24 @@
 
 ## Current status
 
+### December 12, 2026 publication update
+
+Added Benjamin J. McMichael's “The Broader Effects of Occupational Licensing:
+Evidence from Nurse Practitioners” to the reviewed inventory and shared
+publication data. The journal published it online December 9, 2026 and cites
+it in volume 265 (2027), article 105834. The approved `licensing` assignment
+places it on the program page and in the corresponding Publications filter.
+The September CV, original inventory and homepage selection are unchanged.
+
+Quarto 1.10.18 rendered all 14 pages. Only Publications and Licensing gained
+an entry. The bibliography has 50 publications, including 12 in economics and
+18 across the Licensing filter. The DOI resolved to Elsevier. All internal
+links passed, the filter counts matched the six program lists, and the citation
+fit the measured desktop and mobile columns. No setup changes are required.
+After deployment, confirm both live listings and the filter totals.
+
+### Previous release
+
 **Stage: Milestone 2L — Approved, incorporated into `main`, and deployed**
 
 Milestone 2L and its focused readability revision are approved, incorporated

@@ -173,12 +173,12 @@ No additional install command is required for the current static site.
 ### Publication data and rendering
 
 `data/publications.yml` is the single production source used by the public
-Publications page and all six Research-program scholarship lists. It contains 49
-stable records derived from the immutable CV transcription in
-`docs/publications/inventory.yml` and the reviewed metadata overlay in
-`docs/publications/reviewed_inventory.yml`. Source section, publication type,
-and source order come from the CV inventory; reviewed bibliographic fields
-supersede the snapshot where externally checked metadata is available.
+Publications page and all six Research-program scholarship lists. The original
+49 records retain their classifications and order from the immutable CV
+transcription in `docs/publications/inventory.yml`. The reviewed inventory in
+`docs/publications/reviewed_inventory.yml` supplies verified citation fields
+and later additions. Append new records with the next overall and within-section
+source numbers so earlier records retain their order.
 
 `filters/publications.lua` renders the production records during Quarto's normal
 Pandoc pass. The filter supports a complete five-section bibliography and a
@@ -253,14 +253,14 @@ content. Counts are computed from the rendered DOM, the active button exposes
 `aria-pressed`, and a polite live region reports the current result count.
 
 If JavaScript is unavailable or initialization fails, the controls remain
-hidden and all 49 publications, all five disciplinary headings, and all title
+hidden and all 50 publications, all five disciplinary headings, and all title
 links remain available. No network request, external library, package install,
 Node build step, analytics, or tracking is involved. Query-string, hash,
 history-state, and shareable-filter URL support remain deferred.
 
 When changing the filter implementation, verify the All / Licensing / Organ
 Allocation / Torts / Drug Policy / Reproductive Health / Payments counts remain
-`49 / 17 / 4 / 17 / 6 / 4 / 8`, confirm empty sections use `hidden`, test
+`50 / 18 / 4 / 17 / 6 / 4 / 8`, confirm empty sections use `hidden`, test
 keyboard operation and the live status, and repeat the no-JavaScript fallback
 check.
 
