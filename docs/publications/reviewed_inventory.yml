@@ -21,9 +21,9 @@ provenance:
     - source_location
     - pdf_page
   inheritance_rule: >-
-    These source-classification fields remain unchanged for every stable ID and
-    are inherited from docs/publications/inventory.yml. In particular, topic
-    membership never changes a record's disciplinary section or publication type.
+    The original 49 records inherit these fields from docs/publications/inventory.yml.
+    Later publications supply their own section, type and source order here.
+    Topic membership never changes a record's disciplinary section or publication type.
 
 approved_research_program:
   id: payments
@@ -71,9 +71,9 @@ approved_homepage_selection:
     verified citation fields and canonical link rather than duplicate them.
 
 verification_summary:
-  total_records: 49
-  externally_checked: 49
-  verified_without_recorded_caution: 43
+  total_records: 50
+  externally_checked: 50
+  verified_without_recorded_caution: 44
   verified_with_unresolved_fields: 6
   unresolved_record_ids:
     - lr-constitutional-accounting-false-claims-act
@@ -963,3 +963,29 @@ records:
     research_topics: []
     curated_placements: []
     verification: {status: verified, sources: ["https://pubmed.ncbi.nlm.nih.gov/27919323/", "https://scholarship.law.ua.edu/fac_articles/840/"], unresolved_fields: [], notes: ["PubMed and the institutional repository contain surname variants; the reviewed record uses Benjamin J. McMichael."]}
+
+  - id: el-broader-effects-occupational-licensing-nps
+    reviewed_at: "2026-12-12"
+    source_section: "Peer-Reviewed Economic and Law Journals"
+    publication_type: peer_reviewed_journal_article
+    source_order: 50
+    source_section_order: 12
+    title: "The Broader Effects of Occupational Licensing: Evidence from Nurse Practitioners"
+    ordered_authors: ["Benjamin J. McMichael"]
+    publication_status: published
+    venue: "Journal of Public Economics"
+    year: 2027
+    volume: "265"
+    issue: null
+    pages_or_article_number: "105834"
+    identifiers: {doi: "10.1016/j.jpubeco.2026.105834", pmid: null}
+    links:
+      canonical: "https://doi.org/10.1016/j.jpubeco.2026.105834"
+      supplementary: []
+    research_topics: [licensing]
+    curated_placements: []
+    verification:
+      status: verified
+      sources: ["https://doi.org/10.1016/j.jpubeco.2026.105834"]
+      unresolved_fields: []
+      notes: ["Published online December 9, 2026. The journal assigns volume 265 to 2027."]
